@@ -1,0 +1,12 @@
+﻿{
+    "dev":  {
+                "role":  "ADMIN",
+                "salt":  "jgJ5tsYVKxjIr+yjcIR78g==",
+                "hash":  "PeCMylIwMOSyAd1pI8u16dfkUI/gEEYs3l+2H2zs/hs="
+            },
+    "user1":  {
+                  "role":  "USER",
+                  "salt":  "vIzIxJ+oSJkRG6lEKCqNmw==",
+                  "hash":  "smTqO3ACayXk5rMQR6BcK55OGwr++ZvRyuuCIIZzWas="
+              }
+}
